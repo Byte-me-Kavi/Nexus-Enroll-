@@ -1,0 +1,176 @@
+Requirements
+1. Python 3.8 or higher version installed on the system
+2. Windows/Mac/Linux operating system (tested on Windows 11)
+3. Command Prompt or PowerShell access to run the project
+
+
+Project Structure
+
+NexusEnroll/
+├── business/
+│   ├── models/          # Data models (Student, Course, Faculty, Admin)
+│   ├── patterns/        # Patterns (Singleton, Factory, Facade,  Observer)
+│   └── services/        # Business logic services
+├── data/                # Data layer and storage
+├── presentation/        # User interface layer
+├── tests/               # Test cases and validation
+└── docs/                # Documentation
+
+Installation
+
+Step 1: Download/Clone Project
+Ensure the NexusEnroll folder is available on the system
+Navigate to the project directory in your terminal
+
+Step 2: Verify Python Installation
+Open Command Prompt or PowerShell and run:
+    	python --version
+    
+If Python is not installed, download from:
+https://python.org/downloads
+
+Step 3: Navigate to Project Directory
+Open PowerShell/Command Prompt and navigate to project folder:
+    	
+cd "C:\path\to\your\NexusEnroll"
+    
+Example:
+    		cd "C:\Users\YourName\Desktop\NexusEnroll"
+
+
+
+
+
+Step 4: Verify Project Structure
+Ensure the following directories exist:
+business/
+data/
+presentation/
+tests/
+docs/
+
+Running the Application
+
+Run Main Application
+From the project root directory, execute:
+    
+    		python presentation/main.py
+
+This will start the main enrollment system with three modules:
+1. Student Module
+2. Faculty Module  
+3. Admin Module
+
+
+Run Test cases
+To run comprehensive tests:
+   		
+python tests/test_cases.py
+
+This executes 30 test cases covering:
+Basic functionality
+Design pattern validation
+Service layer testing
+Advanced enrollment scenarios
+
+Using the System
+
+Student Module
+Default Students Available:
+ID: 1	 Name: Videesha
+ID: 2	 Name: Chamith
+
+Student Features:
+1. View All Courses
+2. Search Courses (by department, instructor, keyword)
+3. Register for a Course
+4. Drop a Course
+5. View Schedule
+6. Track Progress
+
+Faculty Module
+Default Faculty Available:
+ID: 1	Name: CS
+ID: 2	Name: Maths
+
+Faculty Features:
+1. View My Courses
+2. View Course Roster
+3. Submit Grades
+4. View Course Grades
+5. Request Course Changes
+
+Admin Module
+Default Admins Available:
+ID: 1	Name: Visitha
+ID: 2	Name: Nangi
+
+Admin Features:
+1. Course Management (Create, View, Update, Delete)
+2. Student Management
+3. Faculty Management
+4. Force Enrollment/Drop
+5. Review Change Requests
+6. Generate Reports
+7. System Statistics
+
+	Courses 
+The system comes pre-loaded with:
+
+1. CS101 - Software Architecture
+   	Instructor: Dr.Shamila Sandeepa
+   	Capacity: 30 students
+   	Department: CS
+   	Credits: 3
+
+2. CS102 - DSA (Data Structures & Algorithms)
+   	Instructor: Dr.Akash Sandeepa
+   	Capacity: 25 students
+   	Department: CS
+   	Credits: 3
+
+3. CS103 - Group Project
+   	Instructor: Dr. A.S.S Nadith
+   	Capacity: 40 students
+   	Department: MATH
+   	Credits: 4
+
+Quick Test of the system
+1. Run: python presentation/main.py
+2. Select "1" for Student Module
+3. Enter student ID: 1
+4. Select "1" to View All Courses
+5. Verify courses display without errors
+6. Select "3" to Register for a Course
+7. Enter course code: CS101
+8. Verify successful enrollment
+9. Select "5" to View Schedule
+10. Verify schedule displays correctly
+
+
+Design Patterns Used
+1. Singleton Pattern: NotificationSystem
+2. Factory Pattern: Object creation (Student, Course, Faculty, Admin)
+3. Facade Pattern: EnrollmentFacade for simplified enrollment operations
+4. Observer Pattern: Notification system for system events
+
+Architecture
+3-Tier Architecture: Presentation, Business, Data layers
+Clean separation of concerns
+Modular design for maintainability
+Comprehensive error handling
+
+Notifications
+The system provides real-time notifications for:
+Successful enrollments
+Failed enrollment attempts
+Course capacity warnings
+System errors
+Admin actions
+
+Reports and stats
+Enrollment reports
+System statistics
+Faculty course assignments
+Student progress tracking
+Course utilization metrics
